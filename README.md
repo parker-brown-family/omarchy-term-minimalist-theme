@@ -4,6 +4,10 @@ A dark Omarchy theme. Dark field green, olive text, and one warm light left on.
 
 ![A staircase climbs through the dark to an open, lit door, with a small Terminal Delight window, the palette card and a system monitor in dark green and olive](preview.png)
 
+![A line of light draws a door at the top of the stairs](https://raw.githubusercontent.com/parker-brown-family/omarchy-term-minimalist-theme/52e3b231ea57a4f2d783a8d4a87d53995f61bee3/film-1.webp)
+
+The stairs open with this film: light draws the door, then fills it.
+
 ## Install
 
 ```
