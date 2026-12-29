@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Dark field green, olive text, and one warm light left on.
 
-![A staircase climbs through the dark to an open, lit door, with the palette card and a small system monitor in dark green and olive](preview.png)
+![A staircase climbs through the dark to an open, lit door, with a small Terminal Delight window, the palette card and a system monitor in dark green and olive](preview.png)
 
 ## Install
 
